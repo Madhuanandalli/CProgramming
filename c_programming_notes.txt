@@ -1,0 +1,151 @@
+======================
+C PROGRAMMING NOTES
+======================
+
+This file contains C programming notes with proper comments and examples
+covering basics to advanced concepts.
+
+----------------------------------------------------
+1. INTRODUCTION
+----------------------------------------------------
+- C is a procedural programming language developed by Dennis Ritchie in 1972.
+- Features: portable, efficient, mid-level, fast.
+
+Example: Hello World program
+#include <stdio.h>
+int main() {
+    printf("Hello, World!\n"); // Prints text
+    return 0;
+}
+
+----------------------------------------------------
+2. STRUCTURE OF C PROGRAM
+----------------------------------------------------
+1. Preprocessor directives (#include <stdio.h>)
+2. main() function (entry point)
+3. Declarations (variables)
+4. Statements/logic
+5. return 0;
+
+----------------------------------------------------
+3. DATA TYPES
+----------------------------------------------------
+- Basic: int, float, char, double
+- Derived: arrays, pointers, structures
+- User-defined: typedef, enum
+
+Example:
+int age = 20;
+float pi = 3.14;
+char grade = 'A';
+
+----------------------------------------------------
+4. VARIABLES AND CONSTANTS
+----------------------------------------------------
+- Variable: Named memory location.
+- Constant: Value that doesn’t change.
+
+Example:
+#define PI 3.14159   // macro constant
+const int x = 10;    // constant
+
+----------------------------------------------------
+5. OPERATORS
+----------------------------------------------------
+- Arithmetic: + - * / %
+- Relational: == != > < >= <=
+- Logical: && || !
+- Assignment: = += -= *=
+- Increment/Decrement: ++ --
+
+Example:
+int a=10, b=20;
+printf("%d", a+b); // 30
+
+----------------------------------------------------
+6. CONTROL STATEMENTS
+----------------------------------------------------
+(a) if-else
+if(age >= 18)
+    printf("Eligible");
+else
+    printf("Not eligible");
+
+(b) switch
+switch(day) {
+    case 1: printf("Mon"); break;
+    default: printf("Invalid");
+}
+
+----------------------------------------------------
+7. LOOPS
+----------------------------------------------------
+(a) for loop
+for(int i=1; i<=5; i++) printf("%d ", i);
+
+(b) while loop
+int i=1;
+while(i<=5) { printf("%d ", i); i++; }
+
+(c) do-while
+int j=1;
+do { printf("%d ", j); j++; } while(j<=5);
+
+----------------------------------------------------
+8. ARRAYS
+----------------------------------------------------
+- Collection of elements of same type.
+int marks[5] = {90,85,78,92,88};
+
+----------------------------------------------------
+9. STRINGS
+----------------------------------------------------
+- Strings are character arrays ending with '\0'.
+char name[20] = "Madhu";
+
+----------------------------------------------------
+10. FUNCTIONS
+----------------------------------------------------
+- User-defined function
+int add(int a,int b){ return a+b; }
+
+----------------------------------------------------
+11. POINTERS
+----------------------------------------------------
+- Stores address of another variable.
+int x=10; int *ptr = &x;
+
+----------------------------------------------------
+12. STRUCTURES
+----------------------------------------------------
+- Collection of different data types.
+struct Student { int id; char name[20]; float marks; };
+
+----------------------------------------------------
+13. FILE HANDLING
+----------------------------------------------------
+FILE *fp;
+fp=fopen("test.txt","w");
+fprintf(fp,"Hello File");
+fclose(fp);
+
+----------------------------------------------------
+14. MEMORY MANAGEMENT
+----------------------------------------------------
+- malloc(), calloc(), free()
+int *p = (int*) malloc(5*sizeof(int));
+
+----------------------------------------------------
+15. ADVANCED TOPICS
+----------------------------------------------------
+(a) Recursion
+int fact(int n) { return (n==0)?1:n*fact(n-1); }
+
+(b) Command line arguments
+int main(int argc, char *argv[]) {
+    printf("%s", argv[0]);
+}
+
+======================
+END OF NOTES
+======================
