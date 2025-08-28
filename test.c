@@ -42,16 +42,19 @@ int main(){
     for(int i=2; i<=50; i+=2){
         printf("%d  ",i);
     }
-   for(int i =0; i<=5; i+=2){
-        printf("%d ", i);   
-    }
-    printf("\n");
 
     for(int i=2; i<=50; i+=2){
         printf("%d  ",i);
     }
 
-    
 
+
+
+
+
+    printf("\n");
+    for(int i=5; i<=100; i+=5){
+        printf("%d ",i);
+    }
     return 0;
 }
