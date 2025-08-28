@@ -46,15 +46,22 @@ int main(){
     for(int i=2; i<=50; i+=2){
         printf("%d  ",i);
     }
+    int income = 17;
 
 
-
-
-
-
-    printf("\n");
-    for(int i=5; i<=100; i+=5){
-        printf("%d ",i);
+    switch(income){
+        case 1000:
+        printf("rich\n"); break;
+        case 500:
+        printf("middle class\n"); break;
+        default:
+        printf("poor\n"); break;
     }
+    
+
+
+
+
+    
     return 0;
 }
