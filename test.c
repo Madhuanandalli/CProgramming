@@ -57,11 +57,31 @@ int main(){
         default:
         printf("poor\n"); break;
     }
-    
+    // functions
+ int add(int a, int b){
+    return a+b;
+}
+// arrays
+ int arr[5]={1,2,3,4,5};
+ printf("%d ", arr[2]);
+ // strings
+ char name[] = "C Programming";
+ printf("%s ", name);
+ // s and u
+ Structure:
+struct Student {
+    char name[20];
+    int age;
+};
+struct Student s1 = {"John", 21};
 
-
-
-
+Union:
+union Data {
+    int id;
+    float salary;
+};
+union Data d;
+  
     
     return 0;
 }
